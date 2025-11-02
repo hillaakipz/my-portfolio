@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kipsang | Software Developer</title>
+  <style>
+    /* Reset default styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+    /* Navigation bar */
+    nav {
+      background-color: #1e1e2f;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 10%;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav h1 {
+      font-size: 1.5rem;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #00bcd4;
+    }
+
+    /* Hero section */
+    header {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(135deg, #1e1e2f, #2e2e4f);
+      color: white;
+    }
+
+    header h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #ddd;
+    }
+
+    /* Section styling */
+    section {
+      padding: 60px 10%;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 1.8rem;
+      color: #1e1e2f;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+    }
+
+    .project h3 {
+      color: #00bcd4;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background-color: #1e1e2f;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <h1>Kipsang | Software Developer</h1>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h2>Hello, I'm Kipsang</h2>
+    <p>I'm a passionate Software Developer who builds modern and efficient applications.</p>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I’m a software developer with experience in web and mobile development.
+      I specialize in creating responsive, user-friendly applications using
+      modern technologies like JavaScript, React, Python, and Node.js.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>A personal website showcasing my skills, experience, and projects.</p>
+      </div>
+      <div class="project">
+        <h3>Task Manager App</h3>
+        <p>A productivity app built with React and Firebase for managing daily tasks.</p>
+      </div>
+      <div class="project">
+        <h3>E-commerce API</h3>
+        <p>A backend API built with Node.js and Express for an online store.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p style="text-align:center;">
+      Email: <a href="mailto:hillarykipsang400@gmail.com">hillarykipsang400@gmail.com</a><br>
+      LinkedIn: <a href="#">linkedin.com/in/hillary-kipsang</a><br>
+      GitHub: <a href="#">github.com/kipsang</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Kipsang | Software Developer</p>
+  </footer>
+</body>
+</html>
